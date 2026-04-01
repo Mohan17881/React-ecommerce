@@ -6,6 +6,7 @@ import './App.css'
 function App() {
   return (
     <div>
+      <h1>Hello from app</h1>
       <Navbar />
       <Product />
     </div>
