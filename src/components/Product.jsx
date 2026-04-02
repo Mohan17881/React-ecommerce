@@ -30,7 +30,7 @@ function Product() {
             <div key={product.id} className='product'>
                 <img src = {product.images[0]} />
                 <h3>{product.title}</h3>
-                <p>{product.price}</p>
+                <p>${product.price}</p>
                 <button>Add to cart</button>
                 
              </div>   
